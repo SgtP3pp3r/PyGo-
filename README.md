@@ -27,7 +27,7 @@ Para inicializar el proyecto para establecer el servicio de trabajo, en este cas
 
 `npm create vite@latest`
 
-###Tailwind
+### Tailwind
 Se esta usando la version 4 de tailwindcss, este es el metodo de instalacion.
 
 Instalacion del plugin oficial de Vite
@@ -62,4 +62,4 @@ En la carpeta frontend se ejecutara el siguiente comando para lanzar el servicio
 `npm run dev`
 
 
-##**Encender ambos servicios para trabajar la aplicacion completa**
+## **Encender ambos servicios para trabajar la aplicacion completa**
