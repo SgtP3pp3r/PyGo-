@@ -62,4 +62,4 @@ En la carpeta frontend se ejecutara el siguiente comando para lanzar el servicio
 `npm run dev`
 
 
-****
+##**Encender ambos servicios para trabajar la aplicacion completa**
