@@ -39,8 +39,17 @@ class UserRepository:
         self.conn.commit()
         return self.get_by_tag(user.tag)
 
-    def update():
-        pass
+    def update_progress(self, user_id, experience: int, levels_completed: int):
+        self.cursor.execute(
+            """
+            UPDATE users
+            SET experience = ?, levels_completed = ?
+            WHERE id = ?
+            """,
+            (experience, levels_completed, user_id),
+        )
+        self.conn.commit()
+        return self.get_by(user_id)
 
     def delete(self, user_id):
         self.cursor.execute("DELETE FROM users WHERE id=?", user_id)

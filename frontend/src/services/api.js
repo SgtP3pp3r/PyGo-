@@ -91,3 +91,31 @@ export const loginUser = async (userData) => {
 
     return normalized;
 };
+
+export const updateUserProgress = async (experience, levels_completed) => {
+    const token = localStorage.getItem("token");
+    if (!token) {
+        throw new Error("No hay sesión activa");
+    }
+
+    const response = await fetch(`${API_URL}/progress`, {
+        method: "PATCH",
+        headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${token}`,
+        },
+        body: JSON.stringify({ experience, levels_completed }),
+    });
+
+    const data = await readJsonSafe(response);
+
+    if (!response.ok) {
+        throw new Error(parseErrorMessage(data) || "Error al guardar progreso");
+    }
+
+    if (data.user) {
+        localStorage.setItem("user", JSON.stringify(data.user));
+    }
+
+    return data;
+};

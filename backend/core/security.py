@@ -22,3 +22,9 @@ def verify_password(plain_password: str, hashed_password: str) -> bool:
 def create_token(user_id: int):
     payload = {"sub": str(user_id), "exp": datetime.utcnow() + timedelta(hours=2)}
     return jwt.encode(payload, SECRET_KEY, algorithm=ALGORITHM)
+
+
+# DECODE ACCESS TOKEN
+def decode_token(token: str) -> int:
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+    return int(payload["sub"])

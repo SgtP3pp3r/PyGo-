@@ -40,3 +40,16 @@ class AuthService:
             "token_type": "bearer",
             "user": self._user_public(user),
         }
+
+    def update_progress(self, user_id: int, experience: int, levels_completed: int):
+        user = self.user_repo.get_by(user_id)
+        if not user:
+            raise ValueError("Usuario no encontrado")
+
+        if experience < 0 or levels_completed < 0:
+            raise ValueError("Los valores de progreso no pueden ser negativos")
+
+        updated = self.user_repo.update_progress(
+            user_id, experience, levels_completed
+        )
+        return {"message": "Progreso guardado", "user": self._user_public(updated)}

@@ -24,6 +24,11 @@ class UserLogin(BaseModel):
     password: str
 
 
+class UserProgressUpdate(BaseModel):
+    experience: int
+    levels_completed: int
+
+
 class User(UserBase):
     id: int
 
