@@ -178,7 +178,7 @@ function Register() {
                         />
                     </div>
                     <button
-                        className="rounded font-bold text-[0.8em] uppercase bg-[#ffeba7] text-[#5e6681] shadow-[0_8px_24px_0_rgb(255_235_167_/_20%)] transition-all duration-300 ease-in-out m-4 px-[1.2em] py-[0.6em] border-0 hover:bg-[#5e6681] hover:text-[#ffeba7] hover:shadow-[0_8px_24px_0_rgb(16_39_112_/_20%)]"
+                        className="rounded font-bold text-[0.8em] uppercase bg-[#ffeba7] text-[#5e6681] shadow-[0_8px_24px_0_rgb(255_235_167/20%)] transition-all duration-300 ease-in-out m-4 px-[1.2em] py-[0.6em] border-0 hover:bg-[#5e6681] hover:text-[#ffeba7] hover:shadow-[0_8px_24px_0_rgb(16_39_112/20%)]"
                         type="submit"
                     >
                         Registrarse
