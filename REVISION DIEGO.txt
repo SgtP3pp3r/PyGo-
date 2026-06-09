@@ -1,0 +1,3 @@
+Este es una rama de prueba, en la cual se trabajo parte del frontend y faltan muchas funciones del backend por integrar
+
+09-06-2026
